@@ -20,7 +20,7 @@ tags:
 # 04 — Portable Shebang
 
 > [!info] Related theory  
-> [[Shebang]]
+> [Shebang](../Shebang.md)
 
 ## Objective
 
@@ -60,7 +60,7 @@ Running with Bash
 
 ## Evidence
 
-![[assets/04-portable-shebang.png]]
+![04-portable-shebang](assets/04-portable-shebang.png)
 
 ## How it works
 
@@ -104,7 +104,7 @@ Consider using `#!/usr/bin/env bash` for the Linux System Monitor to support mul
 
 ## Navigation
 
-- Parent: [[Shebang]]
-- Previous: [[03-invalid-interpreter]]
-- Next topic: [[Bash strict mode]]
+- Parent: [Shebang](../Shebang.md)
+- Previous: [03-invalid-interpreter](03-invalid-interpreter.md)
+- Next topic: [Bash strict mode](../../02%20-%20Bash%20Strict%20Mode/Bash%20strict%20mode.md)
 

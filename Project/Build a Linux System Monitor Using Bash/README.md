@@ -20,12 +20,12 @@ Understand Linux resource monitoring, Bash scripting, error handling, data colle
 
 ## Knowledge map
 
-[[What am i want to know?]]
+[What am i want to know?](What%20am%20i%20want%20to%20know%3F.md)
 
 ## Phase 01 — Bash Foundations
 
-- [[01 - Shebang/Shebang|01 — Shebang]]
-- [[02 - Bash Strict Mode/Bash strict mode|02 — Bash Strict Mode]]
+- [01 — Shebang](01%20-%20Shebang/Shebang.md)
+- [02 — Bash Strict Mode](02%20-%20Bash%20Strict%20Mode/Bash%20strict%20mode.md)
 
 ## Phase 02 — System Metrics
 

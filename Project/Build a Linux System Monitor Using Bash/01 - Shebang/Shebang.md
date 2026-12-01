@@ -132,10 +132,10 @@ The configured login shell, currently running shell and script interpreter are n
 
 | Practical | Result |
 |---|---|
-| [[01-with-shebang]] | Passed |
-| [[02-without-shebang]] | Passed |
-| [[03-invalid-interpreter]] | Passed |
-| [[04-portable-shebang]] | Passed |
+| [01-with-shebang](practicals/01-with-shebang.md) | Passed |
+| [02-without-shebang](practicals/02-without-shebang.md) | Passed |
+| [03-invalid-interpreter](practicals/03-invalid-interpreter.md) | Passed |
+| [04-portable-shebang](practicals/04-portable-shebang.md) | Passed |
 
 ## 10. Common problems
 
@@ -178,5 +178,5 @@ This allows Bash to be located through PATH on different Linux environments.
 ## 14. Related notes
 
 - [Project Home](../README.md)
-- [[Bash strict mode]]
-- [[What am i want to know?]]
+- [Bash strict mode](../02%20-%20Bash%20Strict%20Mode/Bash%20strict%20mode.md)
+- [What am i want to know?](../What%20am%20i%20want%20to%20know%3F.md)

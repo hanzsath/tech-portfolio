@@ -20,7 +20,7 @@ tags:
 # 03 — Invalid Interpreter
 
 > [!info] Related theory  
-> [[Shebang]]
+> [Shebang](../Shebang.md)
 
 ## Objective
 
@@ -84,7 +84,7 @@ Can you execute me?
 
 ## Evidence
 
-![[assets/03-invalid-interpreter.png]]
+![03-invalid-interpreter](assets/03-invalid-interpreter.png)
 
 ## Root cause
 
@@ -110,6 +110,6 @@ A bad interpreter error can indicate an invalid interpreter path rather than a p
 
 ## Navigation
 
-- Parent: [[Shebang]]
-- Previous: [[02-without-shebang]]
-- Next: [[04-portable-shebang]]
+- Parent: [Shebang](../Shebang.md)
+- Previous: [02-without-shebang](02-without-shebang.md)
+- Next: [04-portable-shebang](04-portable-shebang.md)

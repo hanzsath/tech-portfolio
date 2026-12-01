@@ -14,7 +14,7 @@ tags:
 # 01 — Script with Shebang
 
 > [!info] Related theory  
-> [[Shebang]]
+> [Shebang](../Shebang.md)
 
 ## Objective
 
@@ -56,7 +56,7 @@ Current interpreter: ./01-with-shebang.sh
 
 ## Evidence
 
-![[assets/01-with-shebang.png]]
+![01-with-shebang](assets/01-with-shebang.png)
 
 ## Observations
 
@@ -76,5 +76,5 @@ These are two separate mechanisms.
 
 ## Navigation
 
-- Parent: [[Shebang]]
-- Next: [[02-without-shebang]]
+- Parent: [Shebang](../Shebang.md)
+- Next: [02-without-shebang](02-without-shebang.md)

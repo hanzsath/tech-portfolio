@@ -17,7 +17,7 @@ tags:
 # 02 — Script without Shebang
 
 > [!info] Related theory  
-> [[Shebang]]
+> [Shebang](../Shebang.md)
 
 ## Objective
 
@@ -61,7 +61,7 @@ sh 02-without-shebang.sh
 
 ## Evidence
 
-![[assets/02-without-shebang.png]]
+![02-without-shebang](assets/02-without-shebang.png)
 
 ## Additional investigation
 
@@ -101,6 +101,6 @@ Explicit interpreter selection improves predictability.
 
 ## Navigation
 
-- Parent: [[Shebang]]
-- Previous: [[01-with-shebang]]
-- Next: [[03-invalid-interpreter]]
+- Parent: [Shebang](../Shebang.md)
+- Previous: [01-with-shebang](01-with-shebang.md)
+- Next: [03-invalid-interpreter](03-invalid-interpreter.md)
