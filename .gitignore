@@ -1,0 +1,49 @@
+# Obsidian configuration
+.obsidian/
+.trash/
+
+# Private notes
+/Private/
+/Personal/
+/Secrets/
+
+# Editor temporary files
+*.swp
+*.swo
+*.swn
+*~
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kdbx
+
+# Runtime files
+*.log
+*.pid
+*.tmp
+
+# Backup files
+*.bak
+*.old
+*.orig
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+
+# Build artifacts
+dist/
+build/
